@@ -1,4 +1,4 @@
 Welcome to the GameJam-Web-Application wiki!
 # Class Diagram 
-![diagram](https://drive.google.com/drive/my-drive)
+![diagram](https://github.com/GDSRS/images/blob/master/paradigmas(1).png)
 
